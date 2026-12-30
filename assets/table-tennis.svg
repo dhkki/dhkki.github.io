@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<title>Two cameras and a predicted table tennis trajectory · schematic</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e6eef6"/><stop offset="1" stop-color="#f5f8fc"/></linearGradient>
+<linearGradient id="surface" x1="0" x2=".9" y1="0" y2=".4"><stop stop-color="#417fc4"/><stop offset="1" stop-color="#245bb0"/></linearGradient>
+<pattern id="net" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(26)"><path d="M0 6V0h6" stroke="#dceaff" stroke-width="1.8" fill="none"/></pattern>
+<g id="camera"><path d="M-2 10v53m-21 12 21-30 21 29M0 48v35" fill="none" stroke="#233952" stroke-linecap="round" stroke-width="5"/><path fill="#253850" d="M-26-15-5-24 28-11v26L6 24l-32-13Z"/><path fill="#496580" d="M-26-15-5-24 28-11 6-3Z"/><path fill="#122c47" d="M6-3 28-11v26L6 24Z"/><ellipse rx="8" ry="10" cx="21" cy="4" stroke="#7c9fbf" stroke-width="3" fill="#0c2343"/><circle cx="23" cy="2" r="3" fill="white"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h640v400H0z"/>
+<path d="M-10 291 423 175l247 109-321 127H157Z" fill="#8ea6bd" opacity=".24"/>
+<path fill="none" stroke="#283e5d" stroke-width="13" d="M92 219v78m156-8v72m298-184v74m-156-26v78m-175-88v76"/>
+<path d="M30 208v17l198 98 384-118v-15z" fill="#173456"/>
+<path d="M30 208 398 97l214 93-384 117Z" fill="url(#surface)" stroke="#fff" stroke-width="4"/>
+<path d="m130 257 375-114" stroke="#fff" stroke-width="2.5"/>
+<path d="m207 153 220 103v-51L207 106Z" fill="#202f46"/><path d="m207 153 220 103v-51L207 106Z" fill="url(#net)"/>
+<path d="M207 154v-51m220 158v-58" stroke="#122c47" stroke-width="7"/><path d="m207 104 220 100" stroke="white" stroke-width="5"/>
+<path d="M66 104 242 104 98 187ZM288 53l-45 51-97 50Z" fill="#84c7f9" fill-opacity=".26" stroke="#7aa4d4" stroke-dasharray="5 5" stroke-width="1.8"/>
+<use href="#camera" transform="translate(58 96)"/><use href="#camera" transform="translate(278 44) scale(.85)"/>
+<path d="M74 195Q162 72 280 86" stroke="#ed8624" stroke-width="4" fill="none"/>
+<path d="M280 86Q383 95 480 196q37-49 105-57" fill="none" stroke="#ef8520" stroke-dasharray="10 7" stroke-width="4.5"/>
+<g stroke="white" stroke-width="2.5" fill="#ff952b"><circle cx="103" cy="159.5" r="7"/><circle cx="151" cy="120" r="8"/><circle cx="212" cy="93" r="9"/><circle cx="280" cy="86" r="13"/><ellipse cx="480" cy="196" rx="18" ry="8" fill="none"/><circle cx="480" cy="196" r="6"/></g>
+<g transform="translate(579 131) rotate(-30)"><rect x="-9" y="27" width="18" height="63" rx="5" fill="#cb925a"/><ellipse rx="30" ry="42" fill="#233451"/><ellipse cx="-4" cy="-2" rx="30" ry="42" fill="#dc503d" stroke="#fcbb87" stroke-width="3"/></g>
+</svg>
