@@ -20,18 +20,12 @@ window.portfolioLinks = {
   outreach: {record: ""}
 };
 
-// 탁구로봇의 시연과 전체 영상 링크를 한국어와 영어 페이지에 연결합니다.
+// 탁구로봇의 전체 영상 링크를 한국어와 영어 페이지에 연결합니다.
 document.addEventListener("DOMContentLoaded", () => {
   const ko = document.documentElement.lang === "ko";
   const full = window.portfolioLinks["table-tennis"].fullVideo.trim();
   const list = document.querySelector('[data-links="table-tennis"]');
   if (!list) return;
-  if (!document.getElementById("demo")) {
-    const demo = document.createElement("a");
-    demo.href = (ko ? "table-tennis.html" : "table-tennis-en.html") + "#demo";
-    demo.textContent = ko ? "시연 영상" : "Demos";
-    list.append(demo);
-  }
   if (/^https:\/\/[^\s]+$/i.test(full)) {
     const link = document.createElement("a");
     link.href = full;

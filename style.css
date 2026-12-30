@@ -151,8 +151,8 @@ html:has(dialog[open]){overflow:hidden}
 @media(max-width:540px){.peek{width:30%;margin-left:.7rem}.paper table{font-size:.85rem}}
 
 [data-links="table-tennis"]{gap:.65rem .85rem}
-.links :is(.action-code,.action-press){display:inline-flex;gap:.45rem;align-items:center;min-height:42px;padding:.45rem .86rem;border:1px solid #175594;border-radius:7px;font-size:.94rem;font-weight:700;line-height:1.4;white-space:nowrap}
+.links :is(.action-code,.action-press,.action-notes){display:inline-flex;gap:.45rem;align-items:center;min-height:42px;padding:.45rem .86rem;border:1px solid #175594;border-radius:999px;font-size:.94rem;font-weight:700;line-height:1.4;white-space:nowrap}
 .links .action-code{color:white;background:#163f70;border-color:#163f70}
-.links .action-press{color:#123f73;background:#edf5ff}
-.links :is(.action-code,.action-press):hover{color:white;background:#0c305b;text-decoration:none}
-@media(max-width:520px){[data-links="table-tennis"]{gap:.6rem}.links :is(.action-code,.action-press){padding:.4rem .7rem}}
+.links .action-press,.links .action-notes{color:#123f73;background:#edf5ff}
+.links :is(.action-code,.action-press,.action-notes):hover{color:white;background:#0c305b;text-decoration:none}
+@media(max-width:520px){[data-links="table-tennis"]{gap:.6rem}.links :is(.action-code,.action-press,.action-notes){padding:.4rem .7rem}}
