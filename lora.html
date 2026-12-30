@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>버스 좌석 현황을 정류장으로 보내기 | Donghyeok Kwak</title>
+<meta name="author" content="Donghyeok Kwak">
+<meta name="description" content="버스가 도착하기 전에 좌석 상황을 확인할 수 있도록 버스 한 대와 정류장 두 곳을 축소 모형으로 만들었습니다.">
+<meta name="theme-color" content="#ffffff">
+<link rel="alternate" hreflang="en" href="lora-en.html">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="links.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">본문으로 이동</a>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="곽동혁 홈"><img src="assets/mark.svg" width="65" height="43" alt=""></a>
+  <nav class="nav" aria-label="메뉴"><a href="index.html#research">연구</a><a href="index.html#experience">경력</a><a href="index.html#awards">수상</a><a href="index.html#teaching">교육</a></nav>
+  <nav class="lang" aria-label="언어 선택"><span>KO</span><a href="lora-en.html" hreflang="en" lang="en" aria-label="English">EN</a></nav>
+ </div>
+</header>
+<main class="wrap" id="main">
+<article class="paper"><div class="meta">Arduino · LoRa</div><h1>버스 좌석 현황을 정류장으로 보내기</h1><p class="introcopy">버스가 도착하기 전에 좌석 상황을 확인할 수 있도록 버스 한 대와 정류장 두 곳을 축소 모형으로 만들었습니다.</p>
+<figure style="max-width:740px;margin:1.6rem auto"><video controls playsinline preload="none" style="display:block;width:100%;border-radius:6px" poster="bus-poster.jpg" src="LoRa.mp4" aria-label="모형 버스가 정류장 사이를 이동한 뒤 표시창을 가까이서 보여 주는 시연"></video><figcaption>모형 버스가 정류장 사이를 이동한 뒤 표시창을 가까이서 보여 주는 시연</figcaption></figure><section><h2>버스에서 정류장까지</h2><p>버스 쪽에서 좌석 상태를 바꾸면 LoRa(장거리 저전력 무선통신) 모듈로 정보를 보냅니다. 정류장의 Arduino가 수신한 값을 LCD(액정 표시 장치)에 표시합니다. 모형 뒤쪽에서는 각 정류장의 제어 보드와 배선을 볼 수 있습니다.</p><figure class="cover"><a href="LoRa.webp"><img loading="lazy" src="LoRa.webp" alt="두 정류장과 오른쪽의 버스 모형 · 사진을 누르면 확대됩니다."></a><figcaption>두 정류장과 오른쪽의 버스 모형 · 사진을 누르면 확대됩니다.</figcaption></figure></section><section><h2>마지막 화면 읽기</h2><p>쌍암공원 정류장 화면에는 Bus1 옆에 39 / 40이 표시됩니다. 아래의 RSSI(수신 신호 세기)는 −54 dBm입니다. 이 숫자는 시연 순간의 신호 세기이며 실제 도로에서의 통신 거리는 이 실험으로 판단할 수 없습니다.</p><figure class="cover"><a href="display.jpg"><img loading="lazy" src="display.jpg" alt="시연 마지막 장면 · 좌석 정보와 무선 신호 세기"></a><figcaption>시연 마지막 장면 · 좌석 정보와 무선 신호 세기</figcaption></figure></section><aside class="cite"><a href="index.html#lora">← 프로젝트 목록</a></aside></article>
+</main>
+<footer><div class="wrap foot"><span>© Donghyeok Kwak</span><a href="mailto:donghyeok937@gm.gist.ac.kr">donghyeok937@gm.gist.ac.kr</a><a href="index.html#research">연구 목록</a></div></footer>
+<dialog aria-labelledby="caption"><img alt=""><div><span id="caption"></span><button aria-label="닫기"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></dialog>
+</body>
+</html>

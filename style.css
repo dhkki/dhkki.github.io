@@ -140,3 +140,12 @@ html:has(dialog[open]){overflow:hidden}
 }
 
 @media(max-width:510px){.contact{display:grid;grid-template-columns:repeat(2,max-content);column-gap:1.8rem;row-gap:.9rem}}
+
+.other{display:flow-root}
+.peek{float:right;width:24%;max-width:162px;margin:.15rem 0 .6rem 1rem}
+.peek img{display:block;width:100%;aspect-ratio:1.65;object-fit:cover;border-radius:5px}
+#lora .peek img{object-position:50% 42%}
+.paper .pair .cover{margin:0}
+.paper table{width:100%;font-variant-numeric:tabular-nums}
+.paper tbody tr:nth-child(odd){background:#f3f7fb}
+@media(max-width:540px){.peek{width:30%;margin-left:.7rem}.paper table{font-size:.85rem}}
