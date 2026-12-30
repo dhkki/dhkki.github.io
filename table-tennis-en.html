@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicting a table tennis ball’s trajectory with two cameras | Donghyeok Kwak</title>
+<meta name="author" content="Donghyeok Kwak">
+<meta name="description" content="To return a human player’s shot, the robot arm has to start moving before the ball arrives. I led the three-person team and was responsible for trajectory prediction and mechanical design.">
+<meta name="theme-color" content="#ffffff">
+<link rel="alternate" hreflang="ko" href="table-tennis.html">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="links.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="en.html" aria-label="Donghyeok Kwak home"><img src="assets/mark.svg" width="65" height="43" alt=""></a>
+  <nav class="nav" aria-label="Main"><a href="en.html#research">Research</a><a href="en.html#experience">Experience</a><a href="en.html#awards">Awards</a><a href="en.html#teaching">Teaching</a></nav>
+  <nav class="lang" aria-label="Language"><a href="table-tennis.html" hreflang="ko" lang="ko" aria-label="한국어">KO</a><span>EN</span></nav>
+ </div>
+</header>
+<main class="wrap" id="main">
+<article class="paper">
+  <div class="meta">GIST · Team lead · Aug 2026</div>
+  <h1>Predicting a table tennis ball’s trajectory with two cameras</h1>
+  <p class="introcopy">To return a human player’s shot, the robot arm has to start moving before the ball arrives. I led the three-person team and was responsible for trajectory prediction and mechanical design.</p>
+  <div class="links" data-links="table-tennis"><a href="https://www.veritas-a.com/news/articleView.html?idxno=624192" target="_blank" rel="noopener noreferrer" class="itemlink"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5H2v13q0 3 3 3h14q3 0 3-3V3H6v15q0 3-2 3M10 7h8m-8 5h8m-8 4h5"/></svg>Award coverage</a></div>
+  <div class="cover"><figure><a href="assets/table-tennis.svg"><img src="assets/table-tennis.svg" alt="Cameras, observed ball positions and the predicted path" loading="lazy"></a><figcaption>Concept illustration. The dashed line represents the predicted path.</figcaption></figure></div><section id="tracking"><h2>Estimating the landing point before the ball crosses the net</h2>
+<p>The ball was small and fast, so its measured position varied from frame to frame. I calibrated the cameras, detected the ball in HSV color space and used a Kalman filter to reduce measurement noise. A physics-based trajectory fit provided an estimate before the ball crossed the net.</p>
+</section>
+<section id="mechanics"><h2>Reducing vibration during fast swings</h2>
+<p>The frame vibrated when the arm rotated rapidly toward the predicted position. I reinforced mounting points on the 3D-printed parts, added supports and moved heavier components closer to the axis of rotation. I tested at least ten mechanical revisions.</p>
+</section>
+<section id="award"><h2>Grand Prize at the 10th GIST AX-Challenge</h2>
+<p>In August 2026, our team (광주신유빈) received the Grand Prize in the robotics track. The coverage below identifies the team and its members.</p>
+</section>
+
+  <aside class="cite"><p>Press · <a href="https://www.veritas-a.com/news/articleView.html?idxno=624192" target="_blank" rel="noopener noreferrer">Veritas Alpha competition report (Korean)</a></p></aside>
+  <div class="links"><a href="en.html#table-tennis" class="itemlink"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/></svg>Research &amp; projects</a><a href="mailto:donghyeok937@gm.gist.ac.kr" class="itemlink"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>Email me</a></div>
+</article>
+</main>
+<footer><div class="wrap foot"><span>© Donghyeok Kwak</span><a href="mailto:donghyeok937@gm.gist.ac.kr">donghyeok937@gm.gist.ac.kr</a><a href="en.html#research">All projects</a></div></footer>
+<dialog aria-labelledby="caption"><img alt=""><div><span id="caption"></span><button aria-label="Close"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></dialog>
+</body>
+</html>
