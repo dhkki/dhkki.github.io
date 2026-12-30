@@ -37,7 +37,7 @@
   <div class="meta">GIST · 광주신유빈 · 3인 팀 · 2026.08</div>
   <h1>두 대의 카메라로 공의 궤적을 예측하는 탁구로봇</h1>
   <p class="introcopy">사람이 친 탁구공을 로봇이 받아치려면 공이 도착하기 전에 로봇팔을 움직여야 합니다. 광주신유빈 팀의 팀장으로 궤적 예측 프로그램과 기구 설계를 맡았습니다.</p>
-  <div class="links" data-links="table-tennis"><a href="https://www.veritas-a.com/news/articleView.html?idxno=624192" target="_blank" rel="noopener noreferrer" class="itemlink"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5H2v13q0 3 3 3h14q3 0 3-3V3H6v15q0 3-2 3M10 7h8m-8 5h8m-8 4h5"/></svg>수상 보도</a></div>
+  <div class="links" data-links="table-tennis"><a class="itemlink action-code" href="https://github.com/dhkki/pingpong" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg>코드 보기</a><a href="https://www.veritas-a.com/news/articleView.html?idxno=624192" target="_blank" rel="noopener noreferrer" class="itemlink action-press"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5H2v13q0 3 3 3h14q3 0 3-3V3H6v15q0 3-2 3M10 7h8m-8 5h8m-8 4h5"/></svg>수상 보도</a></div>
   <section id="demo">
   <h2>로봇 시연과 궤적 예측 화면</h2>
   <div class="clips">
@@ -55,9 +55,7 @@
   <section id="tracking"><h2>네트를 넘기 전에 위치 계산하기</h2>
 <p>작고 빠르게 움직이는 공의 위치가 프레임마다 흔들렸습니다. 두 카메라를 보정하고 색상·채도·명도(HSV)로 공을 검출한 다음 칼만 필터로 관측 잡음을 줄였습니다. 물리 법칙을 반영한 궤적을 근사해 공이 네트를 넘기 전에 도착 위치를 계산했습니다.</p>
 <div class="cover"><figure><a href="assets/table-tennis.svg"><img src="assets/table-tennis.svg" alt="두 카메라와 탁구공의 관측 위치, 예측 경로" loading="lazy"></a><figcaption>궤적 예측 개념도. 점선은 앞으로의 예상 경로를 나타냅니다.</figcaption></figure></div></section>
-<section id="mechanics"><h2>빠른 회전에서 흔들림 줄이기</h2>
-<p>예측한 위치로 팔을 빠르게 돌리면 지지 구조가 흔들렸습니다. 3차원 프린터로 제작한 부품의 고정부를 보강하고 지지대를 추가했습니다. 무거운 부품은 회전 중심 쪽으로 옮겼습니다. 이렇게 구조를 10회 이상 바꿔 가며 시험했습니다.</p>
-</section>
+
 <section id="award"><h2>제10회 GIST 창의융합 AX-Challenge 대상</h2>
 <p>2026년 8월, 광주신유빈 팀이 로봇 AX 경진 부문에서 대상을 받았습니다. 아래 기사에서 수상팀과 참여자 명단을 확인할 수 있습니다.</p>
 </section>

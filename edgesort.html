@@ -27,7 +27,7 @@
   <div class="meta">GIST · 지능형 모터 융합 프로젝트 · 2026</div>
   <h1>EdgeSort · 물건을 집어 분류하는 이동 로봇</h1>
   <p class="introcopy">물건을 집을 때마다 수납 장소까지 갔다 와야 할까? 저희 팀은 로봇 위에 세 칸짜리 바구니를 달았습니다. 로봇은 물건을 집은 자리에서 바로 분류해 담고, 수거를 마치면 스테이션으로 돌아갑니다.</p>
-  <div class="links" data-links="edgesort"><a href="#results" class="itemlink"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 16v-4m5 4V6m5 10V9"/></svg>시험 결과</a></div>
+  <div class="links" data-links="edgesort"><a href="#loss-curves" class="itemlink"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 16v-4m5 4V6m5 10V9"/></svg>손실 그래프</a></div>
   <section id="photos"><h2>실물 수거 과정</h2>
 <div class="strip"><figure><a href="assets/approach.jpg"><img src="assets/approach.jpg" alt="노란 장난감 앞에 있는 시제품" loading="lazy"></a><figcaption>대상에 접근</figcaption></figure><figure><a href="assets/grasp.jpg"><img src="assets/grasp.jpg" alt="로봇이 집게로 장난감을 잡는 모습" loading="lazy"></a><figcaption>집게로 파지</figcaption></figure><figure><a href="assets/edgesort.jpg"><img src="assets/edgesort.jpg" alt="지정된 바구니 칸에 놓인 장난감" loading="lazy"></a><figcaption>지정 칸에 투입</figcaption></figure></div><p>5인 팀에서 저는 YOLO26n 학습, 깊이 영상 기반 주행, 5축 로봇팔 제어와 ArUco 마커를 이용한 복귀 기능을 구현했습니다. 실물 시험은 팀이 함께 만든 시제품으로 진행했습니다.</p>
 </section>
@@ -36,18 +36,9 @@
 <p>Jetson Nano에서 신뢰도 0.50 이상이고 깊이 정보가 유효한 물체 중 아직 수거하지 않은 종류를 찾습니다. 가장 가까운 물체를 골라 검출 영역 중앙의 깊이 중앙값으로 거리를 구합니다. 거리 150 mm 이하, 좌우 오차가 화면 폭의 4.5% 이내인 상태가 세 프레임 이어지면 정지합니다.</p>
 <p>로봇팔의 끝 위치에서 필요한 관절 각도를 역기구학으로 계산했습니다. 실물 수거에서는 미리 저장한 집기 자세와 종류별 투입 자세를 순서대로 실행했습니다.</p>
 <div class="pair"><figure><a href="assets/vision.jpg"><img src="assets/vision.jpg" alt="노란 장난감 검출 화면" loading="lazy"></a><figcaption>수거용 카메라의 물체 인식 결과</figcaption></figure><figure><a href="assets/aruco.jpg"><img src="assets/aruco.jpg" alt="자동 정렬 중인 로봇과 마커 두 개를 검출한 화면" loading="lazy"></a><figcaption>ArUco 마커로 스테이션과의 거리와 각도를 추정</figcaption></figure></div></section>
-<details class="more"><summary>학습 및 검증 손실 그래프</summary><div class="pair"><figure><a href="assets/box-loss.png"><img src="assets/box-loss.png" alt="검출 상자의 회귀 손실" loading="lazy"></a><figcaption>물체 위치 추정 손실</figcaption></figure><figure><a href="assets/loss.png"><img src="assets/loss.png" alt="분류 손실" loading="lazy"></a><figcaption>물체 분류 손실</figcaption></figure></div></details><section id="results"><h2>세 종류의 물건으로 실시한 30회 시험</h2>
-<p>물체의 종류를 맞히고 들어 올린 뒤 집게를 열었을 때 지정 칸에 물체가 남아 있어야 성공으로 기록했습니다.</p>
-<table class="wide"><thead><tr><th scope="col">대상</th><th scope="col">시도</th><th scope="col">인식</th><th scope="col">파지</th><th scope="col">정투입</th></tr></thead>
-<tbody><tr><th scope="row">장난감</th><td>10</td><td>10</td><td>10</td><td>10</td></tr>
-<tr><th scope="row">양말</th><td>10</td><td>10</td><td>10</td><td>10</td></tr>
-<tr><th scope="row">털공</th><td>10</td><td>10</td><td>10</td><td>10</td></tr>
-<tr class="emph"><th scope="row">합계</th><td>30</td><td>30</td><td>30</td><td>30</td></tr>
-</tbody></table>
-<p>이 결과는 세 가지 시험 물체에 대한 분류 수거 성능입니다. 새로운 물체나 낯선 배경에서의 성능, 스테이션 복귀 및 바구니 분리 성공률은 이 시험에 포함하지 않았습니다.</p>
-</section>
+<section id="loss-curves"><h2>학습 및 검증 손실 그래프</h2><div class="pair"><figure><a href="assets/box-loss.png"><img src="assets/box-loss.png" alt="검출 상자의 회귀 손실" loading="lazy"></a><figcaption>물체 위치 추정 손실</figcaption></figure><figure><a href="assets/loss.png"><img src="assets/loss.png" alt="분류 손실" loading="lazy"></a><figcaption>물체 분류 손실</figcaption></figure></div></section>
 
-  <aside class="cite"><p>자료 출처 · GIST 지능형 모터 융합 프로젝트 6조, 「EdgeSort」 최종 발표 10–15쪽. 학습 곡선은 10쪽, 사진은 11·13·14쪽, 시험 결과는 15쪽에 있습니다.</p></aside>
+  <aside class="cite"><p>자료 출처 · GIST 지능형 모터 융합 프로젝트 6조, 「EdgeSort」 최종 발표 자료 중 학습 곡선은 10쪽, 사진은 11·13·14쪽에서 가져왔습니다.</p></aside>
   <div class="links"><a href="index.html#edgesort" class="itemlink"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/></svg>연구 및 프로젝트 목록</a><a href="mailto:donghyeok937@gm.gist.ac.kr" class="itemlink"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>이메일로 문의</a></div>
 </article>
 </main>

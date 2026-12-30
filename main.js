@@ -18,6 +18,10 @@
         existingGitHub.href = value.trim();
         continue;
       }
+      if (key === 'code' && list.querySelector('.action-code')) {
+        list.querySelector('.action-code').href = value.trim();
+        continue;
+      }
       const a = document.createElement('a');
       a.href = value.trim();
       a.textContent = names[key];

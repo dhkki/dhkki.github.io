@@ -37,7 +37,7 @@
   <div class="meta">GIST · Team lead · Aug 2026</div>
   <h1>Predicting a table tennis ball’s trajectory with two cameras</h1>
   <p class="introcopy">To return a human player’s shot, the robot arm has to start moving before the ball arrives. I led the three-person team and was responsible for trajectory prediction and mechanical design.</p>
-  <div class="links" data-links="table-tennis"><a href="https://www.veritas-a.com/news/articleView.html?idxno=624192" target="_blank" rel="noopener noreferrer" class="itemlink"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5H2v13q0 3 3 3h14q3 0 3-3V3H6v15q0 3-2 3M10 7h8m-8 5h8m-8 4h5"/></svg>Award coverage</a></div>
+  <div class="links" data-links="table-tennis"><a class="itemlink action-code" href="https://github.com/dhkki/pingpong" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg>View code</a><a href="https://www.veritas-a.com/news/articleView.html?idxno=624192" target="_blank" rel="noopener noreferrer" class="itemlink action-press"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5H2v13q0 3 3 3h14q3 0 3-3V3H6v15q0 3-2 3M10 7h8m-8 5h8m-8 4h5"/></svg>Award coverage</a></div>
   <section id="demo">
   <h2>Robot demonstration and trajectory viewer</h2>
   <div class="clips">
@@ -55,9 +55,7 @@
   <section id="tracking"><h2>Estimating the landing point before the ball crosses the net</h2>
 <p>The ball was small and fast, so its measured position varied from frame to frame. I calibrated the cameras, detected the ball in HSV color space and used a Kalman filter to reduce measurement noise. A physics-based trajectory fit provided an estimate before the ball crossed the net.</p>
 <div class="cover"><figure><a href="assets/table-tennis.svg"><img src="assets/table-tennis.svg" alt="Cameras, observed ball positions and the predicted path" loading="lazy"></a><figcaption>Concept illustration. The dashed line represents the predicted path.</figcaption></figure></div></section>
-<section id="mechanics"><h2>Reducing vibration during fast swings</h2>
-<p>The frame vibrated when the arm rotated rapidly toward the predicted position. I reinforced mounting points on the 3D-printed parts, added supports and moved heavier components closer to the axis of rotation. I tested at least ten mechanical revisions.</p>
-</section>
+
 <section id="award"><h2>Grand Prize at the 10th GIST AX-Challenge</h2>
 <p>In August 2026, our team (광주신유빈) received the Grand Prize in the robotics track. The coverage below identifies the team and its members.</p>
 </section>
